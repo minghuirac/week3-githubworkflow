@@ -7,5 +7,5 @@ def checkfunc(func, a, b):
 	else:
 		print("FAIL")
 
-# checkfunc(add, "e", 4)
-checkfunc(main.subtract, 19, 4)
+checkfunc(main.add, "e", 4)
+# checkfunc(main.subtract, 19, 4)
