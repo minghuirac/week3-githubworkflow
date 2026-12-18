@@ -1,3 +1,5 @@
+import numpy
+
 print("My favourite food is chimichanga.")
 
 print("Sum 2 numbers")
@@ -7,7 +9,7 @@ print("Sum 2 numbers")
 def add(a, b):
 	try:
 		c = int(a) + int(b)
-		# print(f"Sum: {c}")
+		print(f"Sum: {c}")
 		return c
 	except ValueError:
 		print("Please type in actual numbers!")
