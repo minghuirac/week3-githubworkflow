@@ -9,6 +9,7 @@ def checkfunc(func, a, b):
 
 # checkfunc(add, "e", 4)
 # checkfunc(main.subtract, 19, 4)
-checkfunc(main.subtract, -19, 4)
+# checkfunc(main.subtract, -19, 4)
+checkfunc(main.subtract, "k", "o")
 
 # Junior got himself a butter brick stress ball.
