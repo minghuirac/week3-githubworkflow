@@ -4,6 +4,9 @@ on:
   push:
     branches:
       - main
+  pull:
+    branches:
+      - dev
   workflow_dispatch:
 
 jobs:
@@ -30,3 +33,19 @@ jobs:
 
       - name: Run test.py
         run: python test.py
+
+  release:
+    needs: hello-world # wait for hello-world to pass first
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Create GitHub Release
+        run: gh release create v1.0.${{ github.run_number }} --generate-notes
+        env:
+          GH_TOKEN: ${{ github.token }}
