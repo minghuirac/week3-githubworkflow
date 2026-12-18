@@ -7,7 +7,7 @@ on:
       - dev
   pull_request:
     branches:
-      - dev
+      - main
   workflow_dispatch:
 
 jobs:
@@ -29,8 +29,8 @@ jobs:
       - name: Environment Setup
         run: pip install -r requirements.txt
 
-#      - name: Run main.py
-#        run: python main.py
+      - name: Run main.py
+        run: python main.py
 
       - name: Run test.py
         run: python test.py
