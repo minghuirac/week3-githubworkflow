@@ -7,5 +7,8 @@ def checkfunc(func, a, b):
 	else:
 		print("FAIL")
 
-checkfunc(main.add, "e", 4)
+# checkfunc(add, "e", 4)
 # checkfunc(main.subtract, 19, 4)
+checkfunc(main.subtract, -19, 4)
+
+# Junior got himself a butter brick stress ball.
