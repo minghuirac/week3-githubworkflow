@@ -6,12 +6,12 @@ print("Sum 2 numbers")
 # input1 = input("First number: ")
 # input2 = input("Second number: ")
 
-def add(a, b):
+def subtract(a, b):
 	try:
-		c = int(a) + int(b)
-		print(f"Sum: {c}")
+		c = int(a) - int(b)
+		print(f"Result: {c}")
 		return c
 	except ValueError:
 		print("Please type in actual numbers!")
 
-# add(input1, input2)
+# subtract(input1, input2)
