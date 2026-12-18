@@ -1,0 +1,11 @@
+import main
+
+def checkfunc(func, a, b):
+	if isinstance(func(a, b), int):
+		print(f"Sum: {func(a, b)}")
+		print("PASS")
+	else:
+		print("FAIL")
+
+# checkfunc(add, "e", 4)
+checkfunc(main.add, 8, 4)
