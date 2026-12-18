@@ -8,4 +8,4 @@ def checkfunc(func, a, b):
 		print("FAIL")
 
 # checkfunc(add, "e", 4)
-checkfunc(main.add, 8, 4)
+checkfunc(main.subtract, 19, 4)
